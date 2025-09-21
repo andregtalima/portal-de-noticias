@@ -18,6 +18,43 @@
     color: var(--text-color-primary);
     font: 500 .625rem/1.2 var(--ff);
     letter-spacing: .04em;
+    box-shadow: 0px 4px 16px rgba(2, 6, 23, 0.25);
+}
+
+.separator {
+    border: 1px solid var(--stroke-color);
+    margin-top: 2rem;
+    margin-bottom: .75rem;
+    width: calc(100% - (1rem * 2));
+    margin-inline: auto;
+}
+
+.see-all {
+    display: flex;
+    align-items: center;
+    gap: .25rem;
+    cursor: pointer;
+}
+
+.see-all span {
+    color: var(--text-color-secondary);
+    font: var(--span);
+}
+
+.see-all > div {
+    background-image: url(../assets/icons/ArrowRight.svg);
+    width: 15px;
+    height: 15px;
+}
+
+.see-all:hover {
+    & span {
+        color: var(--brand-color-light);
+    }
+
+    & > div {
+        background-image: url(../assets/icons/ArrowRight-hover.svg);
+    }
 }
 
 @media (width >= 80rem) {
@@ -31,5 +68,11 @@
 
     .mobile-only {
         display: initial;
+    }
+
+    .separator {
+        margin-top: 5rem;
+        width: calc(100% - (1.5rem * 2));
+        margin-inline: auto;
     }
 }
