@@ -21,8 +21,16 @@
 }
 
 body {
-    background-color: var(--bg-color );
+    background-color: var(--bg-color);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
 }
 
 @media (width >= 80rem) {
+    body {
+        max-width: 80rem;
+    }
 }

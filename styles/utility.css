@@ -1,0 +1,25 @@
+.px-md {
+    padding-inline: 1rem;
+}
+
+.py-md  {
+    padding-block: 1rem;
+}
+
+.mobile-only {
+    display: none;
+}
+
+@media (width >= 80rem) {
+    .px-md {
+        padding-inline: 2rem;
+    }
+
+    .p-bottom {
+        padding-bottom: 5rem;
+    }
+
+    .mobile-only {
+        display: initial;
+    }
+}
