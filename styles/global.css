@@ -3,15 +3,15 @@
     --brand-color-dark: #1d4ed8;
     --bg-color: #0f172a;
     --stroke-color: #1e293b;
-    --text-color-primary: #f1f5ff;
+    --text-color-primary: #f1f5f9;
     --text-color-secondary: #cbd5e1;
 
     --ff: "Archivo", sans-serif;
     --h1: 800 1.5rem/1.35 var(--ff);
     --h2: 800 1rem/1.4 var(--ff);
-    --h3: 800 .875/1.4 var(--ff);
-    --span: 600 .875/1.45 var(--ff);
-    --p: 400 .875/1.6 var(--ff);       
+    --h3: 800 .875rem/1.4 var(--ff);
+    --span: 600 .875rem/1.45 var(--ff);
+    --ph: 400 .875rem/1.6 var(--ff);       
 }
 
 * {
@@ -22,11 +22,17 @@
 
 body {
     background-color: var(--bg-color);
+    max-width: 80rem;
+    margin-inline: auto;
 }
 
 a {
     color: inherit;
     text-decoration: none;
+}
+
+img {
+    max-width: 100%;
 }
 
 @media (width >= 80rem) {

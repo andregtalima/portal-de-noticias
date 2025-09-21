@@ -1,0 +1,24 @@
+header {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    & .menu, & .search {
+        display: flex;
+        align-items: center;
+        gap: .5rem;
+    }
+
+    & .logo {
+        & img {
+            padding: 0;
+            margin: 0;
+        }
+    }
+
+    & span {
+        color: var(--text-color-primary);
+        font: var(--h2);
+    }
+}
