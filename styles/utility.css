@@ -10,13 +10,23 @@
     display: none;
 }
 
+.tag {
+    text-transform: uppercase;
+    padding: .25rem .5rem;
+    background-color: var(--brand-color-dark);
+    border-radius: .25rem;
+    color: var(--text-color-primary);
+    font: 500 .625rem/1.2 var(--ff);
+    letter-spacing: .04em;
+}
+
 @media (width >= 80rem) {
     .px-md {
         padding-inline: 2rem;
     }
 
-    .p-bottom {
-        padding-bottom: 5rem;
+    .py-md {
+        padding-block: 1.5rem;
     }
 
     .mobile-only {
