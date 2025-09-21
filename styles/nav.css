@@ -1,0 +1,42 @@
+.nav-mobile {
+    overflow-x: scroll;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    justify-content: space-between;
+    gap: 2rem;
+    border-top: 1px solid var(--stroke-color);
+    border-bottom: 1px solid var(--stroke-color);
+    padding-block: .875rem 0;
+    margin-bottom: 1rem;
+
+    &::-webkit-scrollbar {
+        width: 0;
+    }
+
+    & a {
+        display: block;
+        min-width: 100%;
+    }
+
+    & a span {
+        display: block;
+        min-width: 100%;
+        color: var(--text-color-secondary);
+        font: var(--ph);
+    }
+
+    & a span:hover {
+        color: var(--brand-color-light);
+    }
+}
+
+@media (width >= 80rem) {
+    .nav-mobile {
+        gap: 0;
+        justify-content: space-between;
+        overflow-x: hidden;
+        padding: .875rem;
+        margin-bottom: 1.5rem;
+    }
+}
