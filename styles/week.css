@@ -1,0 +1,46 @@
+#week .cards-week {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+#week header {
+    margin-bottom: 1.5rem;
+}
+
+#week header p {
+    font: var(--span);
+    color: var(--text-color-secondary);
+}
+
+#week .card-week {
+    position: relative;
+    width: 20.5rem;
+
+}
+
+#week .card-week span {
+    position: absolute;
+    left: .5rem;
+    top: .5rem;
+}
+
+#week .card-week h2 {
+    color: var(--text-color-primary);
+    font: var(--h2);
+    margin-top: .5rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+@media (width >= 80rem) {
+    #week .cards-week {
+        flex-direction: row;
+        gap: 1rem;
+    }
+}
