@@ -22,7 +22,7 @@
 
 body {
     background-color: var(--bg-color);
-    max-width: 80rem;
+    max-width: 40rem;
     margin-inline: auto;
 }
 

@@ -1,7 +1,7 @@
 .cards {
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: 2fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 2fr repeat(4, 1fr);
     gap: 1rem;
 }
 
@@ -63,7 +63,7 @@
 }
 
 .text h2 {
-    font: var(--h2);
+    font: var(--h3);
 }
 
 .text h1, .text h2 {
@@ -102,21 +102,19 @@
         grid-row: 2/3;
     }
 
-    .text {
-        width: 35rem;
-        left: 0;
-    }
     .text h1 {
         display: block;
         -webkit-line-clamp: unset;
         line-clamp: unset;
+        width: 35rem;
     }
 
     .text h2 {
         display: -webkit-box;
-        -webkit-line-clamp: 2;
-        line-clamp: 2;
+        -webkit-line-clamp: 3;
+        line-clamp: 3;
         -webkit-box-orient: vertical;
         overflow: hidden;
+        width: 16.5rem;
     }
 }
