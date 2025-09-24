@@ -7,11 +7,13 @@
     --text-color-secondary: #cbd5e1;
 
     --ff: "Archivo", sans-serif;
+    --ff-black: "Archivo Black", sans-serif;
     --h1: 800 1.5rem/1.35 var(--ff);
     --h2: 800 1rem/1.4 var(--ff);
     --h3: 800 .875rem/1.4 var(--ff);
     --span: 600 .875rem/1.45 var(--ff);
-    --ph: 400 .875rem/1.6 var(--ff);       
+    --ph: 400 .875rem/1.6 var(--ff);
+    --ph-black: 400 .875rem/1.4 var(--ff-black);       
 }
 
 * {
@@ -32,7 +34,7 @@ a {
 }
 
 img {
-    width: 100%;
+    max-width: 100%;
 }
 
 @media (width >= 80rem) {
