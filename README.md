@@ -44,10 +44,12 @@ Com design responsivo, a plataforma entrega uma experiência fluida tanto em des
 ## 📷 Pré-visualização  
 
 ### 💻 Versão Desktop  
+
 ![Desktop Preview](./Captura%20de%20tela%20de%202025-09-23%2021-58-37.png)  
 
 ### 📱 Versão Mobile  
-![Mobile Preview](./Captura%20de%20tela%20de%202025-09-23%2022-00-20.png)  
+
+  ![Mobile Preview](./Captura%20de%20tela%20de%202025-09-23%2022-00-20.png)
 
 ---
 
